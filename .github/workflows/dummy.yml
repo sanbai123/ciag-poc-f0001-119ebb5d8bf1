@@ -1,0 +1,13 @@
+name: dummy workflow file
+
+on:
+  push:
+
+permissions:
+  contents: read
+
+jobs:
+  noop:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
